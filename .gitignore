@@ -1,0 +1,20 @@
+# 项目本地虚拟环境与缓存（不污染系统或 $HOME 目录）
+.venv/
+.cache/
+
+# 性能剖析产物（运行脚本自动生成）
+traces/
+*.nsys-rep
+*.sqlite
+*.qdrep
+
+# Python 临时文件
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# macOS / 编辑器
+.DS_Store
+.vscode/
+.idea/
